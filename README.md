@@ -1,4 +1,4 @@
-# bitter-Chocolate
+# Bitter-Chocolate
 ABOUT
 -----
 A premium dark-editorial e-commerce website built entirely with
